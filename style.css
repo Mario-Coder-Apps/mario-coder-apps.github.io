@@ -114,6 +114,15 @@ body {
 .app-md .app-name { color: #2a2420; }
 .app-md .app-line { color: #5e544b; }
 .app-md .app-go { color: #b0661f; }
+/* Pourwall: the icon's cream paper and raspberry paint */
+.app-pw {
+  background: radial-gradient(130% 120% at 0% 0%, #fff6ee 0%, #fbe9e4 55%, #f6d9dc 100%);
+  border: 1.5px solid #efc9cf;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42), inset 0 -4px 0 #d8406c;
+}
+.app-pw .app-name { color: #3b2228; }
+.app-pw .app-line { color: #6e4a52; }
+.app-pw .app-go { color: #d8406c; }
 .app-soon {
   display: inline-block; vertical-align: 3px; margin-left: 6px;
   padding: 2px 8px; border-radius: 999px;
