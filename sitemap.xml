@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://mario-coder-apps.github.io/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -66,6 +66,11 @@
   <url>
     <loc>https://mario-coder-apps.github.io/pourwall/</loc>
     <lastmod>2026-12-04</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mario-coder-apps.github.io/railrise/</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.9</priority>
   </url>
 </urlset>

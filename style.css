@@ -123,6 +123,16 @@ body {
 .app-pw .app-name { color: #3b2228; }
 .app-pw .app-line { color: #6e4a52; }
 .app-pw .app-go { color: #d8406c; }
+/* Railrise: the icon's blue sunburst, red engine and yellow sleepers */
+.app-rr {
+  background: radial-gradient(130% 120% at 0% 0%, #2fb6ff 0%, #0b8bec 55%, #0469d6 100%);
+  border: 1.5px solid #5cc6ff;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42), inset 0 -4px 0 #d8291e;
+}
+.app-rr .app-name { color: #ffffff; text-shadow: 0 1px 0 rgba(2, 40, 100, 0.45); }
+.app-rr .app-line { color: #e3f4ff; }
+.app-rr .app-go { color: #ffc23d; }
+.app-rr .app-soon { color: #ffffff; background: #d8291e; }
 .app-soon {
   display: inline-block; vertical-align: 3px; margin-left: 6px;
   padding: 2px 8px; border-radius: 999px;
