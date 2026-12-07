@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mario-coder-apps.github.io/sitemap.xml
+Sitemap: https://cavebeerentertainment.de/sitemap.xml
