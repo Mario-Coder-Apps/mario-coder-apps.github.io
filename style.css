@@ -140,6 +140,9 @@ body {
   color: #2b3d5e; background: #f3e3b8;
 }
 
+.earlier { margin: 22px 0 0; text-align: center; color: var(--text-dim); font-size: 15px; }
+.earlier a { color: var(--amber-light); font-weight: 700; }
+
 /* --- footer --- */
 footer {
   text-align: center;
